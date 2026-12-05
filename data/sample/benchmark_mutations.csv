@@ -1,0 +1,16 @@
+mutation_id,virus,target_gene,position,ref_residue,alt_residue,drug_class,resistance_label,fold_change,evidence_source
+mut_01,HIV-1,RT,196,A,G,NRTI,1,100.0,Stanford HIVdb 9.5
+mut_02,HIV-1,RT,307,T,C,NNRTI,1,50.0,Stanford HIVdb 9.5
+mut_03,HIV-1,RT,215,T,A,NRTI,1,15.0,Stanford HIVdb 9.5
+mut_04,HIV-1,RT,240,T,G,NNRTI,1,30.0,Stanford HIVdb 9.5
+mut_05,HIV-1,RT,450,C,T,NRTI_MULTIDRUG,1,45.0,Stanford HIVdb 9.5
+mut_06,HIV-1,RT,25,G,A,NRTI,0,0.98,Stanford HIVdb Polymorphism
+mut_07,HIV-1,RT,60,T,C,NNRTI,0,1.02,Stanford HIVdb Polymorphism
+mut_08,HIV-1,RT,110,A,T,NRTI,0,0.94,Stanford HIVdb Polymorphism
+mut_09,HIV-1,RT,175,C,G,NNRTI,0,1.05,Stanford HIVdb Polymorphism
+mut_10,HIV-1,RT,320,A,G,NNRTI,1,2.8,Literature Suspected Accessory
+mut_11,SARS-CoV-2,3CLpro,166,G,T,PROTEASE_INHIBITOR,1,80.0,CoVSpectrum / In Vitro Phenotypic
+mut_12,SARS-CoV-2,3CLpro,150,T,C,PROTEASE_INHIBITOR,1,12.0,GISAID Surveillance
+mut_13,SARS-CoV-2,3CLpro,63,A,T,PROTEASE_INHIBITOR,1,4.2,Structure Biology Cleft Study
+mut_14,SARS-CoV-2,3CLpro,20,T,C,PROTEASE_INHIBITOR,0,1.01,Neutral Synonymous
+mut_15,SARS-CoV-2,3CLpro,90,A,G,PROTEASE_INHIBITOR,0,0.99,Neutral Polymorphism

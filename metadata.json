@@ -1,0 +1,6 @@
+{
+  "name": "GENOME-X: Genomic Resistance Intelligence Platform",
+  "description": "Genomic language model platform for resistance-aware antiviral candidate ranking, mutation effect quantification, and empirical validation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
